@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { Button, ButtonGroup, Checkbox, Label, Textarea, TextInput } from "flowbite-react";
 import axios from 'axios';
 import { ToastContainer, toast } from 'react-toastify';
-import EnquiryList from './Enquiry/enquiryList.jsx';
+import EnquiryList from './Enquiry/EnquiryList.jsx';
 import Swal from 'sweetalert2/dist/sweetalert2.js'
 
 export default function Enquiry() {
